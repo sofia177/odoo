@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Odoo 18",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "/odoo/src/18.0/community/odoo-bin",
+      "console": "integratedTerminal",
+      "args": [
+        "-c", "/odoo/etc/odoo.conf",
+        "--dev=all"
+      ],
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src/18.0"
+      },
+      "python": "${workspaceFolder}/src/18.0/venv/bin/python"
+    }
+  ]
+}
